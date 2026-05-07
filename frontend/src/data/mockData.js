@@ -1,0 +1,98 @@
+export const departments = [
+  "Computer Science",
+  "Information Technology",
+  "Mechanical Engineering",
+  "Civil Engineering",
+  "Applied Science",
+  "Electrical Engineering",
+  "Electronics & Telecom",
+];
+
+export const subjects = [
+  "Data Structures",
+  "Database Management",
+  "Operating Systems",
+  "Engineering Mathematics",
+  "Thermodynamics",
+  "Digital Electronics",
+  "Physics",
+];
+
+export const resourceTypes = ["Notes", "Books", "Question Papers", "Presentations", "Projects"];
+
+export const sampleResources = [
+  {
+    _id: "sample-1",
+    title: "Data Structures and Algorithms Notes",
+    category: "Notes",
+    department: "Computer Science",
+    subject: "Data Structures",
+    fileType: "application/pdf",
+    description: "Curated unit-wise notes with diagrams, complexity tables, and practice problems.",
+    downloads: 428,
+    tags: ["algorithms", "semester-3", "arrays"],
+    uploadedBy: { name: "Prof. Smith" },
+    createdAt: "2026-05-02T10:00:00Z",
+  },
+  {
+    _id: "sample-2",
+    title: "Database Management System Notes",
+    category: "Notes",
+    department: "Information Technology",
+    subject: "Database Management",
+    fileType: "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    description: "Normalization, transactions, SQL examples, and previous internal questions.",
+    downloads: 316,
+    tags: ["dbms", "sql", "normalization"],
+    uploadedBy: { name: "Dr. Johnson" },
+    createdAt: "2026-04-28T10:00:00Z",
+  },
+  {
+    _id: "sample-3",
+    title: "Operating Systems Presentation",
+    category: "Presentations",
+    department: "Computer Science",
+    subject: "Operating Systems",
+    fileType: "application/vnd.ms-powerpoint",
+    description: "Process scheduling, deadlocks, memory management, and Linux internals.",
+    downloads: 254,
+    tags: ["os", "ppt", "deadlock"],
+    uploadedBy: { name: "Prof. Williams" },
+    createdAt: "2026-04-25T10:00:00Z",
+  },
+  {
+    _id: "sample-4",
+    title: "Engineering Mathematics Unit 1 Notes",
+    category: "Notes",
+    department: "Applied Science",
+    subject: "Engineering Mathematics",
+    fileType: "application/pdf",
+    description: "Linear algebra and calculus notes with solved examples for first year students.",
+    downloads: 188,
+    tags: ["maths", "unit-1", "calculus"],
+    uploadedBy: { name: "Dr. Brown" },
+    createdAt: "2026-04-20T10:00:00Z",
+  },
+  {
+    _id: "sample-5",
+    title: "Previous Year Question Papers",
+    category: "Question Papers",
+    department: "Mechanical Engineering",
+    subject: "Thermodynamics",
+    fileType: "application/zip",
+    description: "Exam paper bundle with marking pattern and important repeated topics.",
+    downloads: 152,
+    tags: ["pyq", "thermodynamics", "exam"],
+    uploadedBy: { name: "Prof. Davis" },
+    createdAt: "2026-04-18T10:00:00Z",
+  },
+];
+
+export const categoryCards = [
+  { name: "Computer Science", count: 8, tone: "bg-blue-100 text-blue-600 dark:bg-blue-500/15 dark:text-blue-200" },
+  { name: "Information Technology", count: 6, tone: "bg-emerald-100 text-emerald-600 dark:bg-emerald-500/15 dark:text-emerald-200" },
+  { name: "Mechanical Engineering", count: 5, tone: "bg-violet-100 text-violet-600 dark:bg-violet-500/15 dark:text-violet-200" },
+  { name: "Applied Science", count: 3, tone: "bg-rose-100 text-rose-600 dark:bg-rose-500/15 dark:text-rose-200" },
+  { name: "Electrical Engineering", count: 2, tone: "bg-amber-100 text-amber-600 dark:bg-amber-500/15 dark:text-amber-200" },
+  { name: "Electronics & Telecom", count: 2, tone: "bg-cyan-100 text-cyan-600 dark:bg-cyan-500/15 dark:text-cyan-200" },
+];

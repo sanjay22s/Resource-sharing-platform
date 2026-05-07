@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  @apply min-h-screen bg-slate-50 text-slate-950 antialiased;
+  background:
+    linear-gradient(180deg, rgba(239, 246, 255, 0.92), rgba(255, 255, 255, 0.98)),
+    #f8fafc;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+html.dark body {
+  @apply bg-slate-950 text-slate-100;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(37, 99, 235, 0.18), transparent 32%),
+    radial-gradient(circle at 88% 16%, rgba(14, 165, 233, 0.12), transparent 26%),
+    #020617;
+}
+
+::selection {
+  background: rgba(37, 99, 235, 0.28);
+}
+
+.glass-card {
+  @apply border border-white/70 bg-white/75 shadow-glass backdrop-blur-2xl dark:border-white/10 dark:bg-white/5;
+}
+
+.brand-gradient {
+  background: linear-gradient(135deg, #0b5cff 0%, #0ea5e9 55%, #22c55e 120%);
+}
+
+.soft-grid {
+  background-image:
+    linear-gradient(rgba(37, 99, 235, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 99, 235, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.input-shell {
+  @apply w-full rounded-2xl border border-slate-200 bg-white/80 px-4 py-3 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-brand-500 focus:ring-4 focus:ring-blue-500/10 dark:border-white/10 dark:bg-slate-950/60 dark:text-white dark:placeholder:text-slate-500;
+}
+
+.primary-btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-2xl bg-brand-600 px-5 py-3 text-sm font-semibold text-white shadow-glow transition hover:-translate-y-0.5 hover:bg-brand-700;
+}
+
+.secondary-btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-2xl border border-brand-600/25 bg-white/70 px-5 py-3 text-sm font-semibold text-brand-600 transition hover:border-brand-600 hover:bg-brand-50 dark:border-white/10 dark:bg-white/5 dark:text-blue-200 dark:hover:bg-white/10;
+}
